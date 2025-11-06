@@ -1,0 +1,322 @@
+/* *Váriaveis */
+:root {
+    --cor-principal: #8E2424;
+    --cor-gray: #667885;
+    --cor-darkgray: #101828;
+    --cor-lightgray: #F9FAFB;
+    --cor-lightprincipal: rgba(142, 36, 36, 0.05);
+    --cor-branca: #FFF;
+    --cor-borda: #EAECF0;
+    --font-principal: 'Inter';
+}
+
+body {
+    font-family: var(--font-principal);
+}
+
+.cabecalho, .metrica, .vagas {
+    margin: 96px 0;
+}
+
+/* *Navegação */
+    /* *Design da Barra */
+    .barra {
+        display: flex;
+        justify-content: space-between;
+        padding: 32px 112px;
+        align-items: center;
+        width: 100%; /* Define o tamanho da viewport em 100% */
+        box-sizing: border-box; /* Faz com que respeite o limite e não traga um scroll horizontal */
+    }
+
+    /* *Design dos Itens */
+    .logo {
+        width: 27px;
+        height: 27px;
+    }
+
+    .bar__logo, .bc__lista {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .bar__logo {
+        gap: 8px;
+        margin-right: 120px;
+    }
+
+    .bar__categorias {
+        margin-right: auto;
+    }
+
+    .bc__lista {
+        gap: 32px;
+    }
+
+    .logo__nome {
+        color: #3A404E;
+        font-size: 18px;
+        font-weight: 500;
+    }
+
+    .lista__link {
+        text-decoration: none;
+        color: var(--cor-gray);
+        font-weight: 500;
+    }
+
+    /* *Design dos Itens - Botão */
+    .botao__cadastro {
+        display: flex;
+        padding: 10px 18px;
+        justify-content: center;
+        align-items: center;
+        background: var(--cor-principal);
+        border-radius: 8px;
+        color: var(--cor-branca);
+    }
+
+/* *Header */
+    .cabecalho {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        gap: 24px;
+        /* margin: 96px 0; */
+    }
+
+    .cab__subtitulo {
+        color: var(--cor-principal);
+        font-weight: 600;
+    }
+
+    .cab__titulo {
+        color: var(--cor-darkgray);
+        font-size: 48px;
+        font-weight: 600;
+    }
+
+    .cab__texto {
+        font-size: 20px;
+        font-weight: 400;
+        text-align: center;
+        max-width: 800px;
+        color: var(--cor-gray);
+    }
+
+/* *Métricas */
+    .metrica {
+        display: flex;
+        justify-content: center;
+    }
+
+    .met__container {
+        max-width: 280px;
+        margin: 0 32px;
+    }
+
+    .met__dados {
+        font-size: 60px;
+        font-weight: 600;
+        color: var(--cor-principal);
+        padding-bottom: 12px;
+    }
+
+    .met__subtitulo {
+        font-size: 18px;
+        font-weight: 500;
+        color: var(--cor-darkgray);
+        padding-bottom: 8px;
+    }
+
+    .met__texto {
+        font-weight: 400;
+        color: var(--cor-gray);
+    }
+
+/* *Vagas */
+    .vagas {
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+        margin-top: 192px;
+    }
+
+    .vag__etiqueta {
+        text-align: center;
+        font-size: 14px;
+        font-weight: 500;
+        color: var(--cor-principal);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 4px 12px;
+        border-radius: 16px;
+        background: var(--cor-lightprincipal);
+        max-width: 125px;
+    }
+
+    .vag__titulo {
+        font-size: 36px;
+        font-weight: 600;
+        color: var(--cor-darkgray);
+        text-align: center;
+        margin: 20px 0;
+    }
+
+    .vag__descricao {
+        font-size: 20px;
+        font-weight: 400;
+        text-align: center;
+        color: var(--cor-gray);
+    }
+
+    .vag__imagem {
+        width: 1216px;
+        height: 400px;
+        margin: 64px 0;
+    }
+
+    /* *Vagas-Disponíveis */
+    /* .vagas-disponiveis {
+
+    } */
+
+    .vd__titulo {
+        font-size: 20px;
+        font-weight: 500;
+        color: var(--cor-darkgray);
+        display: flex;
+        align-items: baseline;
+        margin: 64px 0 32px 0;
+    }
+
+    .vd__container {
+        display: flex;
+        padding: 24px 24px 28px 24px;
+        flex-direction: column;
+        align-items: baseline;
+        gap: 24px;
+        border-radius: 16px;
+        border: 1px solid var(--cor-borda);
+        width: 768px;
+        margin: 24px 0;
+    }
+
+    .etiqueta__titulo {
+        font-size: 18px;
+        font-weight: 500;
+        color: var(--cor-darkgray);
+    }  
+
+    /* *Feedback */
+    .feedback {
+        display: flex;
+        padding: 64px;
+        flex-direction: column;
+        align-items: center;
+        gap: 32px;
+        border-radius: 16px;
+        background: var(--cor-lightprincipal);
+        margin: 0 112px;
+    }
+
+    .fb__titulo {
+        color: var(--cor-principal);
+        text-align: center;
+        font-size: 14px;
+        font-weight: 600;
+    }
+
+    .fb__comentario {
+        color: var(--cor-darkgray);
+        text-align: center;
+        font-size: 36px;
+        font-weight: 500;
+        width: 1088px;
+    }
+
+    .fb__avatar {
+        width: 56px;
+        height: 56px;
+    }
+
+    .fb__nome {
+        color: var(--cor-darkgray);
+        text-align: center;
+        font-weight: 500;
+    }
+
+    .fb__funcao {
+        color: var(--cor-gray);
+        font-size: 14px;
+        text-align: center;
+        font-weight: 400;
+    }
+
+    /* *Rodapé - Formulário */
+    .rodape {
+        display: flex;
+        padding: 96px 0;
+        margin-top: 96px;
+        flex-direction: column;
+        align-items: center;
+        background-color: var(--cor-lightgray);
+    }
+
+    .rod__titulo {
+        text-align: center;
+        font-size: 36px;
+        font-weight: 600;
+        color: var(--cor-darkgray);
+        margin-bottom: 20px;
+    }
+
+    .rod__descricao {
+        font-size: 20px;
+        font-weight: 400;
+        text-align: center;
+        color: var(--cor-gray);
+        margin-bottom: 40px;
+    }
+
+    .rod__formulario {
+        display: flex;
+        align-items: flex-start;
+        gap: 16px;
+        margin-bottom: 32px;
+    }
+
+    .rf__caixa {
+        display: flex;
+        padding: 12px 14px 12px 16px;
+        align-items: center;
+        gap: 8px;
+        border: 1px solid var(--cor-borda);
+        border-radius: 8px;
+        box-shadow: 0 1px 2px 0 rgba(16, 24, 40, 0.05);
+    }
+
+    .rf__caixa-email {
+        display: none;
+    }
+
+    .rf__botao {
+        display: flex;
+        padding: 12px 20px;
+        justify-content: center;
+        align-items: center;
+        gap: 8px;
+        border-radius: 8px;
+        border: 1px solid var(--cor-principal);
+        box-shadow: 0 1px 2px 0 rgba(16, 24, 40, 0.05);
+        background: var(--cor-principal);
+        color: var(--cor-branca);
+    }
+
+    .rod__texto {
+        color: #98A2B3;
+    }
